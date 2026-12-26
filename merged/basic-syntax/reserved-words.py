@@ -1,0 +1,3 @@
+# Reserved words cannot be used as identifiers
+# e.g. and, assert, break, class, continue, def, del, elif, else, except, ...
+print("See Python reserved keywords")
